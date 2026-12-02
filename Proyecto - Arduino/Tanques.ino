@@ -205,6 +205,9 @@ Serial.print(",");
 Serial.print(nivel2, 1);
 Serial.print(",");
 Serial.print(nivel3, 1);
+Serial.print(valvulaAbierta1, 1);
+Serial.print(valvulaAbierta2, 1);
+Serial.print(valvulaAbierta3, 1);
 Serial.println(",F");
 
  
