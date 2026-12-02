@@ -272,7 +272,11 @@ class CTanque {
   }
 
   private void evaluarSeguridad() {
-    m_valvulaAbierta = (m_nivelActual >= m_umbralCritico);
+   if (m_nivelActual >= m_umbralCritico) {
+    m_valvulaAbierta = true;
+  } else if (m_nivelActual <= 25.0) {
+    m_valvulaAbierta = false;
+  }
   }
 
   // [POO - GETTERS]
